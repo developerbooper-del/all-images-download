@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Images Download</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="shared.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="brand-row">
+        <img class="brand-icon" src="icons/icon48.png" alt="">
+        <span class="brand-name">All Images Download</span>
+        <span class="brand-spark" aria-hidden="true">✦</span>
+      </div>
+      <div class="hero-copy">
+        <div>
+          <p class="eyebrow">CAPTURAR · ORGANIZAR · BAIXAR</p>
+          <h1>Imagens da página</h1>
+          <p class="subtitle">Encontre as imagens desta aba e escolha o que salvar.</p>
+        </div>
+        <button id="scan" class="scan-button"><span aria-hidden="true">⌕</span> Analisar aba</button>
+      </div>
+      <div class="hero-orb orb-one" aria-hidden="true"></div>
+      <div class="hero-orb orb-two" aria-hidden="true"></div>
+    </header>
+
+    <section class="workspace">
+      <p id="status" class="status" role="status"><span class="status-dot" aria-hidden="true"></span><span>Clique em “Analisar aba” para começar.</span></p>
+
+      <section class="filters" aria-label="Filtros">
+        <label class="filter-field"><span>Tamanho mínimo</span><span class="input-wrap"><input id="min-size" type="number" min="0" max="100000" value="0"><span>px</span></span></label>
+        <label class="filter-field"><span>Formato</span><select id="format"><option value="all">Todos os formatos</option></select></label>
+      </section>
+      <label class="preview-toggle"><input id="preview-toggle" type="checkbox"><span class="toggle-track" aria-hidden="true"></span><span><strong>Ativar prévias</strong><small>Carrega miniaturas conforme você rola a lista</small></span></label>
+
+      <div class="actions">
+        <label class="select-all"><input id="select-all" type="checkbox"><span class="custom-check" aria-hidden="true"></span>Selecionar visíveis</label>
+        <div class="action-buttons"><button id="cancel" class="cancel-button" hidden>Cancelar</button><button id="download" class="download-button" disabled><span aria-hidden="true">↓</span> Baixar selecionadas</button></div>
+      </div>
+
+      <div class="list-heading"><span>RESULTADOS</span><span class="list-accent" aria-hidden="true"></span></div>
+      <ul id="images" aria-label="Imagens encontradas"></ul>
+      <div id="empty-state" class="empty-state"><span class="empty-icon" aria-hidden="true">▧</span><strong>Sua seleção começa aqui</strong><span>Analise a aba para encontrar imagens.</span></div>
+      <p class="notice"><span aria-hidden="true">ⓘ</span> Prévia remota só carrega após ativação ou clique e omite cookies/referrer. Downloads de outros domínios pedem acesso temporário. Respeite direitos autorais; HTTP não é criptografado e SVG pode conter conteúdo ativo.</p>
+    </section>
+  </main>
+</body>
+</html>
